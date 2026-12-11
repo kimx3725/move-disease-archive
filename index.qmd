@@ -89,8 +89,8 @@ As with all Movebank-hosted data, the MDA includes both public and controlled-ac
 **Email:** [marta.valldeperes\@gmail.com](mailto:marta.valldeperes@gmail.com)
 
 **Contributor:** Will Rogers\
-**Organization:** Yale University\
-**Email:** [will.rogers\@yale.edu](mailto:will.rogers@yale.edu)
+**Organization:** Princeton University\
+**Email:** [will.rogers\@princeton.edu](mailto:will.rogers@princeton.edu)
 
 **For technical assistance with Movebank:** [support\@movebank.org](mailto:support@movebank.org)
 :::
