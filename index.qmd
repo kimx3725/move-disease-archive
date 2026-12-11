@@ -23,7 +23,7 @@ The MDA aims to:
 
 -**Identify additional data gaps that could be addressed with an integrated data system**: What kinds of pathogen data are not available in current research?
 
-![](images/MDA_flow.png){fig-align="center" width="2000"}
+![](images/MDA_flow.png){fig-align="center" width="500"}
 
 ## How to participate
 Read below to find out how you can contribute to the MDA by participating in datasets or initiating new collaborations and beneficial uses of the data. 
@@ -55,7 +55,7 @@ The archive is designed to support a wide range of beneficial uses, including:
 As with all Movebank-hosted data, the MDA includes both public and controlled-access studies. We strongly encourage users to contact data owners about proposed uses, as they can offer critical ecological and diagnostic context. Please also review Movebank's [terms of use](https://www.movebank.org/cms/movebank-content/general-movebank-terms-of-use) and [user agreement](https://www.movebank.org/cms/movebank-content/data-policy#user_agreement). For help with data-sharing requests, contact [dongmin.d.kim\@gmail.com](mailto:dongmin.d.kim@gmail.com). 
 :::
 
-## Contact
+## Leadership Team
 
 ::: callout-note
 ## Contact Information
@@ -64,7 +64,7 @@ As with all Movebank-hosted data, the MDA includes both public and controlled-ac
 **Organization:** Smithsonian's National Zoo and Conservation Biology Institute\
 **Email:** [dongmin.d.kim\@gmail.com](mailto:dongmin.d.kim@gmail.com)
 
-**MoveDiseaseArchive PI:** Kevin Morelle\
+**MoveDiseaseArchive co-PI:** Kevin Morelle\
 **Organization:** Max Planck Institute of Animal Behavior \& Minuartia\
 **Email:** [kmorelle\@ab.mpg.de](mailto:kmorelle@ab.mpg.de)
 
