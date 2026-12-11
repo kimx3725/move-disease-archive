@@ -1,0 +1,27 @@
+/* Navbar styles (your existing rules) */
+.navbar-brand img {
+  height: 50px !important;
+}
+
+.navbar-logo {
+  max-height: 50px;
+  width: auto;
+  padding-right: 4px;
+}
+
+/* ---- DataTables custom styles ---- */
+
+/* Prevent header wrapping */
+th.dt-head-nowrap {
+  white-space: nowrap;
+}
+
+/* Allow table to expand fully */
+.dataTables_wrapper {
+  width: 100% !important;
+}
+
+/* Prevent wrapping in specific columns */
+td.nowrap {
+  white-space: nowrap;
+}
